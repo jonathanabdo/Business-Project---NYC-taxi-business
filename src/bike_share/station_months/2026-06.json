@@ -1,0 +1,79 @@
+{
+  "rides": 5383833,
+  "month": "2026-06",
+  "members": {
+    "member": 4278103,
+    "casual": 1105730
+  },
+  "types": {
+    "electric_bike": 3882949,
+    "classic_bike": 1500884
+  },
+  "meanMinutes": 14.0,
+  "startLocated": 5380679,
+  "start": [
+    {
+      "name": "W 21 St & 6 Ave",
+      "count": 18105,
+      "lat": 40.74174,
+      "lng": -73.99416
+    },
+    {
+      "name": "Pier 61 at Chelsea Piers",
+      "count": 17486,
+      "lat": 40.74687,
+      "lng": -74.00821
+    },
+    {
+      "name": "Cooper Square & Astor Pl",
+      "count": 17278,
+      "lat": 40.72951,
+      "lng": -73.99075
+    },
+    {
+      "name": "9 Ave & W 33 St",
+      "count": 16005,
+      "lat": 40.75257,
+      "lng": -73.99676
+    },
+    {
+      "name": "7 Ave & Central Park South",
+      "count": 15783,
+      "lat": 40.76674,
+      "lng": -73.97907
+    }
+  ],
+  "endLocated": 5369671,
+  "end": [
+    {
+      "name": "W 21 St & 6 Ave",
+      "count": 18135,
+      "lat": 40.74174,
+      "lng": -73.99416
+    },
+    {
+      "name": "Pier 61 at Chelsea Piers",
+      "count": 17519,
+      "lat": 40.74687,
+      "lng": -74.00821
+    },
+    {
+      "name": "Cooper Square & Astor Pl",
+      "count": 17280,
+      "lat": 40.72951,
+      "lng": -73.99075
+    },
+    {
+      "name": "9 Ave & W 33 St",
+      "count": 16014,
+      "lat": 40.75257,
+      "lng": -73.99676
+    },
+    {
+      "name": "7 Ave & Central Park South",
+      "count": 15759,
+      "lat": 40.76674,
+      "lng": -73.97907
+    }
+  ]
+}

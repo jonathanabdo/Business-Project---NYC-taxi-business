@@ -1,0 +1,79 @@
+{
+  "rides": 5244782,
+  "month": "2026-08",
+  "members": {
+    "member": 4117440,
+    "casual": 1127342
+  },
+  "types": {
+    "electric_bike": 3831472,
+    "classic_bike": 1413310
+  },
+  "meanMinutes": 14.2,
+  "startLocated": 5241916,
+  "start": [
+    {
+      "name": "W 21 St & 6 Ave",
+      "count": 17730,
+      "lat": 40.74174,
+      "lng": -73.99416
+    },
+    {
+      "name": "Pier 61 at Chelsea Piers",
+      "count": 16751,
+      "lat": 40.74687,
+      "lng": -74.00821
+    },
+    {
+      "name": "E 17 St & Broadway",
+      "count": 16030,
+      "lat": 40.73701,
+      "lng": -73.99013
+    },
+    {
+      "name": "7 Ave & Central Park South",
+      "count": 15312,
+      "lat": 40.76674,
+      "lng": -73.97907
+    },
+    {
+      "name": "W 31 St & 7 Ave",
+      "count": 15185,
+      "lat": 40.74916,
+      "lng": -73.9916
+    }
+  ],
+  "endLocated": 5230063,
+  "end": [
+    {
+      "name": "W 21 St & 6 Ave",
+      "count": 17760,
+      "lat": 40.74174,
+      "lng": -73.99416
+    },
+    {
+      "name": "Pier 61 at Chelsea Piers",
+      "count": 16698,
+      "lat": 40.74687,
+      "lng": -74.00821
+    },
+    {
+      "name": "7 Ave & Central Park South",
+      "count": 15081,
+      "lat": 40.76674,
+      "lng": -73.97907
+    },
+    {
+      "name": "W 31 St & 7 Ave",
+      "count": 15068,
+      "lat": 40.74916,
+      "lng": -73.9916
+    },
+    {
+      "name": "E 17 St & Broadway",
+      "count": 14930,
+      "lat": 40.73701,
+      "lng": -73.99013
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "rides": 4694366,
+  "month": "2026-05",
+  "members": {
+    "member": 3834441,
+    "casual": 859925
+  },
+  "types": {
+    "electric_bike": 3387462,
+    "classic_bike": 1306904
+  },
+  "meanMinutes": 13.5,
+  "startLocated": 4691924,
+  "start": [
+    {
+      "name": "W 21 St & 6 Ave",
+      "count": 16590,
+      "lat": 40.74174,
+      "lng": -73.99416
+    },
+    {
+      "name": "Cooper Square & Astor Pl",
+      "count": 16276,
+      "lat": 40.72951,
+      "lng": -73.99075
+    },
+    {
+      "name": "Pier 61 at Chelsea Piers",
+      "count": 16073,
+      "lat": 40.74687,
+      "lng": -74.00821
+    },
+    {
+      "name": "Broadway & E 14 St",
+      "count": 14121,
+      "lat": 40.73455,
+      "lng": -73.99074
+    },
+    {
+      "name": "7 Ave & Central Park South",
+      "count": 13462,
+      "lat": 40.76674,
+      "lng": -73.97907
+    }
+  ],
+  "endLocated": 4682848,
+  "end": [
+    {
+      "name": "W 21 St & 6 Ave",
+      "count": 16650,
+      "lat": 40.74174,
+      "lng": -73.99416
+    },
+    {
+      "name": "Cooper Square & Astor Pl",
+      "count": 16287,
+      "lat": 40.72951,
+      "lng": -73.99075
+    },
+    {
+      "name": "Pier 61 at Chelsea Piers",
+      "count": 16099,
+      "lat": 40.74687,
+      "lng": -74.00821
+    },
+    {
+      "name": "Broadway & E 14 St",
+      "count": 14167,
+      "lat": 40.73455,
+      "lng": -73.99074
+    },
+    {
+      "name": "7 Ave & Central Park South",
+      "count": 13372,
+      "lat": 40.76674,
+      "lng": -73.97907
+    }
+  ]
+}

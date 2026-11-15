@@ -1,0 +1,79 @@
+{
+  "rides": 1219273,
+  "month": "2026-02",
+  "members": {
+    "member": 1110676,
+    "casual": 108597
+  },
+  "types": {
+    "electric_bike": 888307,
+    "classic_bike": 330966
+  },
+  "meanMinutes": 11.8,
+  "startLocated": 1218156,
+  "start": [
+    {
+      "name": "W 21 St & 6 Ave",
+      "count": 5412,
+      "lat": 40.74174,
+      "lng": -73.99416
+    },
+    {
+      "name": "Pier 61 at Chelsea Piers",
+      "count": 5408,
+      "lat": 40.74687,
+      "lng": -74.00821
+    },
+    {
+      "name": "Lafayette St & E 8 St",
+      "count": 4692,
+      "lat": 40.73021,
+      "lng": -73.99103
+    },
+    {
+      "name": "W 31 St & 7 Ave",
+      "count": 4477,
+      "lat": 40.74916,
+      "lng": -73.9916
+    },
+    {
+      "name": "11 Ave & W 41 St",
+      "count": 4350,
+      "lat": 40.7603,
+      "lng": -73.99884
+    }
+  ],
+  "endLocated": 1211287,
+  "end": [
+    {
+      "name": "Pier 61 at Chelsea Piers",
+      "count": 5433,
+      "lat": 40.74687,
+      "lng": -74.00821
+    },
+    {
+      "name": "W 21 St & 6 Ave",
+      "count": 5400,
+      "lat": 40.74174,
+      "lng": -73.99416
+    },
+    {
+      "name": "Lafayette St & E 8 St",
+      "count": 4667,
+      "lat": 40.73021,
+      "lng": -73.99103
+    },
+    {
+      "name": "W 31 St & 7 Ave",
+      "count": 4454,
+      "lat": 40.74916,
+      "lng": -73.9916
+    },
+    {
+      "name": "11 Ave & W 41 St",
+      "count": 4364,
+      "lat": 40.7603,
+      "lng": -73.99884
+    }
+  ]
+}
